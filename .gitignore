@@ -1,0 +1,53 @@
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Ignore Raw Dataset Only
+data/raw/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# IDE Settings
+.vscode/
+.idea/
+
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.log
+*.tmp
+*.bak
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# Database Backup Files
+*.sql.bak
+*.dump
+
+# Excel Temporary Files
+~$*.xlsx
+~$*.xls
+
+# Python Testing
+.pytest_cache/
+.coverage
+htmlcov/
